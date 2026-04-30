@@ -56,4 +56,18 @@ public:
             current = current->next;
         }
 
-       
+        if (current->next != NULL && nim == current->next->noMhs) {
+            cout << "\nDuplicate roll numbers not allowed" << endl;
+            return;
+        }
+
+        // Step 9: Insert between current and current->next
+        newNode->next = current->next; // Step 9a
+        newNode->prev = current;       // Step 9b
+
+        // Insert last node
+        if (current->next != NULL) {
+            current->next->prev = newNode; // Step 9c
+        }
+        current->next = newNode; // Step 9d
+    }
