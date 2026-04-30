@@ -222,3 +222,14 @@ int main() {
                 cout << "Invalid option\n";
                 break;
         }
+
+        cout << "\nPress Enter to continue...";
+        cin.ignore();
+        cin.get();
+        // system("clear") atau system("cls") tergantung OS
+        system("clear"); 
+
+    } while (choice != '6');
+
+    return 0;
+}
