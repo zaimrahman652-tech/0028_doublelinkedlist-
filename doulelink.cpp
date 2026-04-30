@@ -93,3 +93,10 @@ public:
             cout << "\nRecord not found" << endl;
             return;
         }
+
+        // Step 2: If node is at the beginning
+        if (current == START) {
+            START = START->next; // Step 2a
+            if (START != NULL) {
+                START->prev = NULL; // Step 2b
+         
